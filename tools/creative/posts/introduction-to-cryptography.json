@@ -1,0 +1,74 @@
+{
+ "vendor": "Course prep",
+ "code": "Introduction to Cryptography",
+ "theme": "terminal",
+ "art": "code",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Cryptography basics",
+   "title": "Encrypt, hash or *sign?*",
+   "sub": "Three tools that are easy to mix up."
+  },
+  {
+   "type": "list",
+   "title": "What each one *does*",
+   "items": [
+    [
+     "Encrypt",
+     "Keeps data secret. The right key reverses it."
+    ],
+    [
+     "Hash",
+     "Shows if data changed. It is built to be one-way."
+    ],
+    [
+     "Sign",
+     "Shows who sent it and that nothing changed."
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Who holds the *key?*",
+   "left": {
+    "tag": "Symmetric",
+    "head": "One shared key",
+    "text": "Fast, so it suits large amounts of data. Example: AES."
+   },
+   "right": {
+    "tag": "Asymmetric",
+    "head": "A key pair",
+    "text": "Slower, so it suits key exchange and signatures. Example: RSA."
+   }
+  },
+  {
+   "type": "facts",
+   "title": "Sizes to *remember*",
+   "items": [
+    [
+     "AES block",
+     "128 bits"
+    ],
+    [
+     "Smallest AES key",
+     "128 bits"
+    ],
+    [
+     "Largest AES key",
+     "256 bits"
+    ],
+    [
+     "SHA-256 output",
+     "256 bits"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Can you *explain* all three?",
+   "text": "Practice cryptography questions with explanations."
+  }
+ ],
+ "caption": "Encryption hides data. Hashing checks it. Signing shows who sent it. 🔑\n\nIf those three blur together, swipe through this quick refresher.\n\nTip: AES always uses a 128-bit block, even when the key is 256 bits.\n\nWhich one confused you first? More practice at www.certsclub.com\n\n#Cryptography #CyberSecurity #ITStudents #CertsClub"
+}
