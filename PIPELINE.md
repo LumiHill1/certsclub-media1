@@ -20,6 +20,14 @@ Used for Workday tracks, WGU courses and any other exam without published figure
 - Health topics: general, uncontroversial wellness basics only; no diet, weight or medical advice.
 - Never claim to have real or leaked exam questions, for any exam.
 
+## Vendor notes
+- The queue line gives the vendor after the bar. Use it as the vendor field and write for that audience.
+- SailPoint: identity and access teams. Palo Alto Networks: firewall, SASE and SOC teams; use the current role-based certification names.
+- MuleSoft: integration developers and architects. The exams are now Salesforce certifications; use the current official name and check Salesforce's retirement list. For Delta or Maintenance exams, confirm they are still offered; if not, record as skipped.
+- ISC2: security professionals; official exam outlines publish domain weights. AI-Security is a certificate course topic, so do not call it a certification exam.
+- IIA: internal auditors. Use the syllabus in force now (CIA Challenge syllabus changed June 2026). Say who each Challenge Exam is open to.
+- Several codes share a subject (CIA Challenge, MCD, XDR/XSIAM). Give each a clearly different topic and never schedule two of the same family on one day.
+
 ## Steps
 1. **Pick** codes from the top of `queue.txt`, one for each open slot tomorrow, and do steps 2 to 6 for each. If a code is already in `posted.txt` with a date, remove it from the queue and take the next. If the queue is empty, stop and say so.
 2. **Research** it on the vendor's official page: questions, duration, price, level, domain weights, retirement date and any replacement version. If the exam is retired, record the skip reason in `posted.txt`, remove it from the queue and try the next code. If the question count or weights are not published officially, make a **concept post** (below) instead of skipping (check at most 18 codes per run). Never use third-party figures.

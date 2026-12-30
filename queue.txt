@@ -7,35 +7,83 @@ Network-and-Security-Foundation | WGU course: Network and Security Foundation
 Data-Management-Foundations | WGU course: Data Management Foundations
 Workday-Pro-Integrations
 Web-Development-Foundation | WGU course: Web Development Foundation
-Applied-Probability-and-Statistics | WGU course: Applied Probability and Statistics
+Apprentice | Palo Alto Networks: Cybersecurity Apprentice
 Workday-Pro-HCM-Reporting
+MCD-Assoc | MuleSoft: MCD Assoc
+IIA-IAP | IIA: Internal Audit Practitioner
+CC | ISC2: CC
+Applied-Probability-and-Statistics | WGU course: Applied Probability and Statistics
+CloudSec-Pro | Palo Alto Networks: Cloud Security Professional
 Digital-Forensics-in-Cybersecurity | WGU course: Digital Forensics in Cybersecurity
-Accounting-for-Decision-Makers | WGU course: Accounting for Decision Makers
+Identity-Security-Administrator | SailPoint: Identity Security Administrator
 Workday-Pro-Recruiting
+MCD-Level-1 | MuleSoft: MCD Level 1
+NetSec-Analyst | Palo Alto Networks: Network Security Analyst
+Accounting-for-Decision-Makers | WGU course: Accounting for Decision Makers
+IIA-CHAL-ACCTG | IIA: CIA Challenge Exam for accountants
+CCSP | ISC2: CCSP
 Introduction-to-IT | WGU course: Introduction to IT
-Secure-Software-Design | WGU course: Secure Software Design
+NetSec-Architect | Palo Alto Networks: Network Security Architect
 Workday-Pro-Compensation
+MCD-Level-2 | MuleSoft: MCD Level 2
+Secure-Software-Design | WGU course: Secure Software Design
+IIA-CHAL-ACCTG-CHS | IIA: CIA Challenge Exam for accountants, Chinese Simplified (check)
+CGRC | ISC2: CGRC
+NetSec-Pro | Palo Alto Networks: Network Security Professional
 Organizational-Behavior | WGU course: Organizational Behavior
-Introduction-to-Biology | WGU course: Introduction to Biology
 Workday-Pro-Benefits
+Introduction-to-Biology | WGU course: Introduction to Biology
+NGFW-Engineer | Palo Alto Networks: Next-Generation Firewall Engineer
+MCD-Level1-Delta | MuleSoft: MCD Level1 Delta
+IdentityIQ-Associate | SailPoint: IdentityIQ Associate
 Cloud-Deployment-and-Operations | WGU course: Cloud Deployment and Operations
-Global-Economics-for-Managers | WGU course: Global Economics for Managers
+IIA-CHAL-QISA | IIA: CIA Challenge Exam, information systems auditors
+CSSLP | ISC2: CSSLP
+PCCP | Palo Alto Networks: Cybersecurity Practitioner
 Workday-Pro-Absence
+Global-Economics-for-Managers | WGU course: Global Economics for Managers
+MCD-PRO | MuleSoft: MCD PRO
+SD-WAN-Engineer | Palo Alto Networks: SD-WAN Engineer
 Foundations-of-Computer-Science | WGU course: Foundations of Computer Science
-Applied-Algebra | WGU course: Applied Algebra
+IIA-CHALL-SGP | IIA: CIA Challenge Exam, Singapore (check)
+ISSAP | ISC2: ISSAP
 Workday-Pro-Time-Tracking
+Applied-Algebra | WGU course: Applied Algebra
+SecOps-Pro | Palo Alto Networks: Security Operations Professional
+MCD-RAML | MuleSoft: MCD RAML
 Cybersecurity-Architecture-and-Engineering | WGU course: Cybersecurity Architecture and Engineering
-Financial-Management | WGU course: Financial Management
 Workday-Pro-Talent-and-Performance
+SSE-Engineer | Palo Alto Networks: Security Service Edge Engineer
+IIA-CIA-Part1 | IIA: CIA Part 1
+ISSEP | ISC2: ISSEP
+Financial-Management | WGU course: Financial Management
+IdentityIQ-Engineer | SailPoint: IdentityIQ Engineer
+MCIA-Level-1 | MuleSoft: MCIA Level 1
+XDR-Analyst | Palo Alto Networks: XDR Analyst
 Web-Development-Applications | WGU course: Web Development Applications
-Ethics-In-Technology | WGU course: Ethics In Technology
 Workday-Prism-Analytics
+Ethics-In-Technology | WGU course: Ethics In Technology
+XDR-Engineer | Palo Alto Networks: XDR Engineer
+IIA-CIA-Part2 | IIA: CIA Part 2
+ISSMP | ISC2: ISSMP
+MCIA-Level-1-Maintenance | MuleSoft: MCIA Level 1 Maintenance
 Operations-Management | WGU course: Operations Management
-Integrated-Physical-Sciences | WGU course: Integrated Physical Sciences
 Workday-Adaptive-Planning
+XSIAM-Analyst | Palo Alto Networks: XSIAM Analyst
+Integrated-Physical-Sciences | WGU course: Integrated Physical Sciences
+IIA-CIA-Part3 | IIA: CIA Part 3
+SSCP | ISC2: SSCP
 Data-Driven-Decision-Making | WGU course: Data Driven Decision Making
-Managing-Human-Capital | WGU course: Managing Human Capital
+XSIAM-Engineer | Palo Alto Networks: XSIAM Engineer
+MCPA-Level-1 | MuleSoft: MCPA Level 1
 Workday-Procure-to-Pay
+IdentityNow-Engineer | SailPoint: IdentityNow Engineer
+Managing-Human-Capital | WGU course: Managing Human Capital
+XSOAR-Engineer | Palo Alto Networks: XSOAR Engineer
 Health-Fitness-and-Wellness | WGU course: Health Fitness and Wellness
-Organizational-Behaviors-and-Leadership | WGU course: Organizational Behaviors and Leadership
+IIA-CRMA-ADV | IIA: Certification in Risk Management Assurance
+AI-Security | ISC2: AI Security certificates (no AI security certification exam released as of 2026-12-30)
+MCPA-Level-1-Maintenance | MuleSoft: MCPA Level 1 Maintenance
 Workday-Record-to-Report
+PSE-Strata-Associate | Palo Alto Networks: PSE Strata Associate (check it is still offered)
+Organizational-Behaviors-and-Leadership | WGU course: Organizational Behaviors and Leadership
