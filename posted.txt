@@ -121,3 +121,4 @@ AI-Security (ISC2) | 2026-12-31 18:00 | night | chip
 Managing-Cloud-Security | 2026-12-31 12:00 | blocks | firewall
 Foundations-of-Programming-Python | 2026-12-31 15:00 | comic | target
 Workday-Pro-HCM-Core | 2026-12-31 19:30 | magazine | chart
+Network-and-Security-Foundation | 2026-12-31 21:00 | transit | network
