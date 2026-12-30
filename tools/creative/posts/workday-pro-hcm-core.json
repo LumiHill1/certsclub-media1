@@ -1,0 +1,62 @@
+{
+ "vendor": "Workday",
+ "code": "Pro HCM Core",
+ "theme": "magazine",
+ "art": "chart",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Workday staffing models",
+   "title": "Pick *before* you hire",
+   "sub": "Position or job management?"
+  },
+  {
+   "type": "bignum",
+   "num": "1",
+   "title": "One model *for each org*",
+   "text": "It is set per supervisory organization. Lower ones inherit it, but you can change theirs."
+  },
+  {
+   "type": "compare",
+   "title": "Control or *speed?*",
+   "left": {
+    "tag": "Position management",
+    "head": "More control",
+    "text": "Each position has its own hiring rules. You need an open, approved position to hire."
+   },
+   "right": {
+    "tag": "Job management",
+    "head": "More speed",
+    "text": "One set of hiring rules covers the whole organization. Openings are not limited."
+   }
+  },
+  {
+   "type": "list",
+   "title": "Before you *decide*",
+   "items": [
+    [
+     "Do you report on open positions?",
+     "Only position management shows open and filled positions."
+    ],
+    [
+     "Do you track position history?",
+     "That also needs position management."
+    ],
+    [
+     "Is it a high-volume team?",
+     "Job management suits teams that hire often."
+    ],
+    [
+     "Is it still early?",
+     "The model locks once positions or hiring restrictions exist."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Know *when* to use each",
+   "text": "Practice Workday Pro HCM Core questions with explanations."
+  }
+ ],
+ "caption": "Workday admins: one early setup choice shapes how every team hires. 🧩\n\nPosition management gives tighter control. Job management is faster and more flexible.\n\nOnce an organization has positions or hiring restrictions, you can't switch its staffing model with the usual edit task.\n\nWhich one does your team use? Prepare for Pro HCM Core at www.certsclub.com\n\n(Workday Pro is for Workday customers and partners.)\n\n#Workday #WorkdayHCM #HRIS #CertsClub"
+}
