@@ -1,41 +1,41 @@
 # CertsClub Instagram queue: add one exam code per line (optionally "CODE | Exam name").
 # The daily CertsClub task turns up to TEN lines per run into carousels, schedules them, then moves them to posted.txt.
-Managing-Cloud-Security
-Foundations-of-Programming-Python
+Managing-Cloud-Security | WGU course: Managing Cloud Security
+Foundations-of-Programming-Python | WGU course: Foundations of Programming Python
 Workday-Pro-HCM-Core
-Network-and-Security-Foundation
-Data-Management-Foundations
+Network-and-Security-Foundation | WGU course: Network and Security Foundation
+Data-Management-Foundations | WGU course: Data Management Foundations
 Workday-Pro-Integrations
-Web-Development-Foundation
-Applied-Probability-and-Statistics
+Web-Development-Foundation | WGU course: Web Development Foundation
+Applied-Probability-and-Statistics | WGU course: Applied Probability and Statistics
 Workday-Pro-HCM-Reporting
-Digital-Forensics-in-Cybersecurity
-Accounting-for-Decision-Makers
+Digital-Forensics-in-Cybersecurity | WGU course: Digital Forensics in Cybersecurity
+Accounting-for-Decision-Makers | WGU course: Accounting for Decision Makers
 Workday-Pro-Recruiting
-Introduction-to-IT
-Secure-Software-Design
+Introduction-to-IT | WGU course: Introduction to IT
+Secure-Software-Design | WGU course: Secure Software Design
 Workday-Pro-Compensation
-Organizational-Behavior
-Introduction-to-Biology
+Organizational-Behavior | WGU course: Organizational Behavior
+Introduction-to-Biology | WGU course: Introduction to Biology
 Workday-Pro-Benefits
-Cloud-Deployment-and-Operations
-Global-Economics-for-Managers
+Cloud-Deployment-and-Operations | WGU course: Cloud Deployment and Operations
+Global-Economics-for-Managers | WGU course: Global Economics for Managers
 Workday-Pro-Absence
-Foundations-of-Computer-Science
-Applied-Algebra
+Foundations-of-Computer-Science | WGU course: Foundations of Computer Science
+Applied-Algebra | WGU course: Applied Algebra
 Workday-Pro-Time-Tracking
-Cybersecurity-Architecture-and-Engineering
-Financial-Management
+Cybersecurity-Architecture-and-Engineering | WGU course: Cybersecurity Architecture and Engineering
+Financial-Management | WGU course: Financial Management
 Workday-Pro-Talent-and-Performance
-Web-Development-Applications
-Ethics-In-Technology
+Web-Development-Applications | WGU course: Web Development Applications
+Ethics-In-Technology | WGU course: Ethics In Technology
 Workday-Prism-Analytics
-Operations-Management
-Integrated-Physical-Sciences
+Operations-Management | WGU course: Operations Management
+Integrated-Physical-Sciences | WGU course: Integrated Physical Sciences
 Workday-Adaptive-Planning
-Data-Driven-Decision-Making
-Managing-Human-Capital
+Data-Driven-Decision-Making | WGU course: Data Driven Decision Making
+Managing-Human-Capital | WGU course: Managing Human Capital
 Workday-Procure-to-Pay
-Health-Fitness-and-Wellness
-Organizational-Behaviors-and-Leadership
+Health-Fitness-and-Wellness | WGU course: Health Fitness and Wellness
+Organizational-Behaviors-and-Leadership | WGU course: Organizational Behaviors and Leadership
 Workday-Record-to-Report
