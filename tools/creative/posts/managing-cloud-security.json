@@ -1,0 +1,79 @@
+{
+ "vendor": "WGU",
+ "code": "Managing Cloud Security",
+ "theme": "blocks",
+ "art": "firewall",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "WGU Cloud Security",
+   "title": "Who *patches* the server?",
+   "sub": "In the cloud, the answer depends on what you bought."
+  },
+  {
+   "type": "compare",
+   "title": "Same cloud, *split* duties",
+   "left": {
+    "tag": "IaaS",
+    "head": "You run more",
+    "text": "You look after the operating system, your apps and your network controls."
+   },
+   "right": {
+    "tag": "SaaS",
+    "head": "You run less",
+    "text": "The provider runs the operating system and network controls. App duties are shared."
+   }
+  },
+  {
+   "type": "facts",
+   "title": "Who runs the *operating system?*",
+   "items": [
+    [
+     "On-premises",
+     "You"
+    ],
+    [
+     "IaaS",
+     "You"
+    ],
+    [
+     "PaaS",
+     "Provider"
+    ],
+    [
+     "SaaS",
+     "Provider"
+    ]
+   ],
+   "note": "Based on Microsoft's shared responsibility model."
+  },
+  {
+   "type": "list",
+   "title": "These are *always* yours",
+   "items": [
+    [
+     "Data",
+     "Classify it, protect it and decide how to encrypt it."
+    ],
+    [
+     "Endpoints",
+     "Secure the laptops and phones that connect."
+    ],
+    [
+     "Accounts",
+     "Create them, manage them and remove old ones."
+    ],
+    [
+     "Access",
+     "Set roles and turn on multifactor authentication."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Which side is it *on?*",
+   "text": "Practice WGU Managing Cloud Security questions with explanations."
+  }
+ ],
+ "caption": "Moving to the cloud doesn't hand over every security job. ☁️\n\nWith IaaS, patching the operating system is still on you. With PaaS and SaaS, the provider does it.\n\nYour data, accounts and access rules stay with you every time.\n\nStudying Managing Cloud Security at WGU? Save slide 4, then try some questions at www.certsclub.com\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #CloudSecurity #SharedResponsibility #CertsClub"
+}
