@@ -1,0 +1,75 @@
+{
+ "vendor": "WGU",
+ "code": "Data Management - Foundations",
+ "theme": "stamp",
+ "art": "database",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "WGU DATA MANAGEMENT",
+   "title": "One shop, *three* data models",
+   "sub": "Watch a simple idea turn into real tables."
+  },
+  {
+   "type": "facts",
+   "title": "Start with the *shop*",
+   "items": [
+    [
+     "Entity",
+     "Customer"
+    ],
+    [
+     "Attribute",
+     "Email"
+    ],
+    [
+     "Second entity",
+     "Order"
+    ],
+    [
+     "Relationship",
+     "Places"
+    ]
+   ],
+   "note": "One customer places many orders."
+  },
+  {
+   "type": "list",
+   "title": "Now draw it *three times*",
+   "items": [
+    [
+     "Conceptual",
+     "The big picture: customers place orders."
+    ],
+    [
+     "Logical",
+     "Adds the details, such as email and order date. Not tied to one database product."
+    ],
+    [
+     "Physical",
+     "The real design: tables, columns, keys and storage."
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "The keys that *link* them",
+   "left": {
+    "tag": "In the customer table",
+    "head": "Primary key",
+    "text": "customer_id. Unique for every row and never empty."
+   },
+   "right": {
+    "tag": "In the order table",
+    "head": "Foreign key",
+    "text": "customer_id again. It can repeat, because one customer can place many orders."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Now model your *own* idea",
+   "text": "Practice WGU Data Management - Foundations questions with explanations."
+  }
+ ],
+ "caption": "A tiny online shop is all you need to learn data modeling. 🗂️\n\nConceptual shows the idea, logical adds the detail, and physical is what you build in the database.\n\nA primary key can't repeat. A foreign key can, and that's how one customer gets many orders.\n\nTaking Data Management - Foundations at WGU? Test yourself at www.certsclub.com\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #SQL #DataModeling #CertsClub"
+}
