@@ -1,6 +1,5 @@
 # CertsClub Instagram queue: add one exam code per line (optionally "CODE | Exam name").
 # The daily CertsClub task turns up to TEN lines per run into carousels, schedules them, then moves them to posted.txt.
-Workday-Pro-HCM-Core
 Network-and-Security-Foundation | WGU course: Network and Security Foundation
 Data-Management-Foundations | WGU course: Data Management Foundations
 Workday-Pro-Integrations
