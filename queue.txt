@@ -1,6 +1,5 @@
 # CertsClub Instagram queue: add one exam code per line (optionally "CODE | Exam name").
 # The daily CertsClub task turns up to TEN lines per run into carousels, schedules them, then moves them to posted.txt.
-Managing-Cloud-Security | WGU course: Managing Cloud Security
 Foundations-of-Programming-Python | WGU course: Foundations of Programming Python
 Workday-Pro-HCM-Core
 Network-and-Security-Foundation | WGU course: Network and Security Foundation

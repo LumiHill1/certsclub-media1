@@ -118,3 +118,4 @@ IdentityNow-Engineer | skipped (not in current SailPoint list; current exam is C
 IIA-CHAL-ACCTG-CHS | skipped (not listed by The IIA as a separate current exam)
 IIA-CHALL-SGP | skipped (not listed by The IIA as a separate current exam)
 AI-Security (ISC2) | 2026-12-31 18:00 | night | chip
+Managing-Cloud-Security | 2026-12-31 12:00 | blocks | firewall
