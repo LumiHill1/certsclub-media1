@@ -119,3 +119,4 @@ IIA-CHAL-ACCTG-CHS | skipped (not listed by The IIA as a separate current exam)
 IIA-CHALL-SGP | skipped (not listed by The IIA as a separate current exam)
 AI-Security (ISC2) | 2026-12-31 18:00 | night | chip
 Managing-Cloud-Security | 2026-12-31 12:00 | blocks | firewall
+Foundations-of-Programming-Python | 2026-12-31 15:00 | comic | target
