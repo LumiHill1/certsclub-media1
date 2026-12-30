@@ -1,2 +1,2 @@
 # CertsClub Instagram queue: add one exam code per line (optionally "CODE | Exam name").
-# The daily CertsClub task turns up to FIVE lines per run into carousels, schedules them, then moves them to posted.txt.
+# The daily CertsClub task turns up to TEN lines per run into carousels, schedules them, then moves them to posted.txt.

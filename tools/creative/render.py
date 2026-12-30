@@ -1,6 +1,6 @@
 """Creative CertsClub carousels. Usage: python3 tools/creative/render.py post.json outdir
 Writes slide1.jpg.. (1080x1350). Exits 1 if any text overflows or a font/theme/art is wrong.
-Post JSON: vendor, code, theme (beam|notes|poster|countdown|terminal|blocks|magazine|night), art, date (calendar art), slides[], caption.
+Post JSON: vendor, code, theme (beam|notes|poster|countdown|terminal|blocks|magazine|night|transit|comic|stamp|sunrise), art, date (calendar art), slides[], caption.
 In titles, *word* is highlighted. Slide types:
  cover  {kicker,title,sub,chip}        compare {title,left:{tag,head,text},right:{...},note}
  bars   {title,items:[[name,"17%"]],note}   bignum {num,title,text}
@@ -10,7 +10,7 @@ In titles, *word* is highlighted. Slide types:
 import html, json, os, re, sys, base64
 from playwright.sync_api import sync_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
-THEMES = ("beam", "notes", "poster", "countdown", "terminal", "blocks", "magazine", "night")
+THEMES = ("beam", "notes", "poster", "countdown", "terminal", "blocks", "magazine", "night", "transit", "comic", "stamp", "sunrise")
 
 def fonts():
     out = []
@@ -125,6 +125,19 @@ h1{font-size:var(--h1)}h2{font-size:var(--h2)}mark{background:none;color:var(--a
 
 .night{--bg:#101014;--fg:#fff;--soft:#c0bfd0;--dim:#2c2b38;--a:#ff8a5c;--k:#ffb199;--ink:#1c0d07;--l:#fff;--l2:#7f7be8;--s:#3532a0;--s2:#5b57d9;--card:#22212d;--cfg:#fff;--csoft:#c0bfd0;--hf:'bricolage-grotesque';--hw:700;--lh:1.02;--ls:-3px;--h1:116px;--h2:80px;--kf:'instrument-sans'}
 .night .bgd{background:radial-gradient(ellipse 900px 560px at 50% 0,#4a45d6,transparent 72%)}.night:not(.cover) .bgd{background:radial-gradient(ellipse 760px 420px at 50% 100%,#3a36b0,transparent 72%)}.night.cover,.night.cta{text-align:center}.night.cover .art{left:50%;right:auto;transform:translateX(-50%);width:480px;height:480px}.night.cover .main,.night.cta .main{align-items:center}.night .chip{align-self:center;border-radius:99px}.night .url{width:100%;border-radius:99px}
+
+.transit{--bg:#fff;--fg:#0a2342;--soft:#4a5f7a;--dim:#dce5ee;--a:#e4002b;--k:#c70026;--ink:#fff;--l:#0a2342;--l2:#0077c8;--s:#e6f1fa;--s2:#8cc4ea;--card:#e6f1fa;--cfg:#0a2342;--csoft:#4a5f7a;--hf:'instrument-sans';--hw:700;--lh:1.02;--ls:-4px;--h1:118px;--h2:76px;--kf:'instrument-sans'}
+.transit .bgd{background:linear-gradient(#e4002b,#e4002b) 34px 0/16px 100% no-repeat,linear-gradient(#0077c8,#0077c8) 0 42px/100% 16px no-repeat}.transit .bgd:before{content:"";position:absolute;left:18px;top:26px;width:48px;height:48px;border-radius:50%;background:#fff;border:10px solid #0a2342}.transit .top{padding-top:10px}.transit .li>b{border-radius:14px}
+
+.comic{--bg:#19c3e6;--fg:#0c0c0c;--soft:#0b3944;--dim:#0fa3c2;--a:#ffe600;--k:#0c0c0c;--ink:#0c0c0c;--l:#0c0c0c;--l2:#ff3d7f;--s:#fff;--s2:#ff3d7f;--card:#fff;--cfg:#0c0c0c;--csoft:#333;--hf:'anton';--hw:400;--lh:1.16;--ls:0;--h1:134px;--h2:86px;--kf:'caveat-brush'}
+.comic .bgd{background:radial-gradient(circle,rgba(255,255,255,.55) 0 7px,transparent 8px) 0 0/34px 34px;-webkit-mask:linear-gradient(215deg,#000,transparent 48%)}.comic .kick{font-size:62px;font-weight:400}.comic mark{background:linear-gradient(transparent 17%,#ffe600 17% 85%,transparent 85%);color:#0c0c0c;padding:0 14px;margin:0 -6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.comic .card,.comic .url,.comic .chip,.comic .track{border:6px solid #0c0c0c;border-radius:10px}.comic .card{box-shadow:12px 12px 0 #0c0c0c}.comic .grid,.comic .cmp{gap:38px;padding-right:12px}.comic .track{background:#fff;height:calc(var(--bh,30px) + 10px)}.comic .track i{border-radius:0}.comic .li>b{border:6px solid #0c0c0c;line-height:64px}.comic .big{color:#fff;-webkit-text-stroke:10px #0c0c0c;paint-order:stroke fill}
+
+.stamp{--bg:#c99a63;--fg:#2b1608;--soft:#4b2c14;--dim:#b2834c;--a:#8c1d18;--k:#7a1612;--ink:#fff3df;--l:#2b1608;--l2:#5a3a1d;--s:#f7e6c8;--s2:#e2bd86;--card:#f7e6c8;--cfg:#2b1608;--csoft:#5a3a1d;--hf:'barlow-condensed';--hw:700;--lh:.94;--ls:-1px;--h1:152px;--h2:98px;--kf:'space-mono'}
+.stamp .bgd{inset:36px;border:6px dashed #8a5c2c}.stamp .kick{font-size:34px;font-weight:700}.stamp .chip{background:none;border:6px solid #8c1d18;color:#8c1d18;transform:rotate(-3deg)}.stamp .card,.stamp .url{border-radius:4px}.stamp.cover .art{right:10px;width:450px;height:450px;transform:rotate(5deg)}
+
+.sunrise{--bg:#ffc83d;--fg:#3a0f2b;--soft:#6b2f4c;--dim:#eeb021;--a:#d4145a;--k:#b30d49;--ink:#fff;--l:#3a0f2b;--l2:#ff7a1a;--s:#fff3cf;--s2:#ff9d3b;--card:#fff3cf;--cfg:#3a0f2b;--csoft:#6b2f4c;--hf:'bricolage-grotesque';--hw:800;--lh:.98;--ls:-4px;--h1:126px;--h2:82px;--kf:'instrument-sans'}
+.sunrise .bgd{background:radial-gradient(circle at 50% 21%,#ff7a1a 0 250px,transparent 252px),repeating-conic-gradient(from 0deg at 50% 21%,#ffd664 0 9deg,transparent 9deg 18deg)}.sunrise:not(.cover) .bgd{background:radial-gradient(circle at 100% 0,#ff7a1a 0 150px,transparent 152px)}.sunrise.cover .art{left:50%;right:auto;transform:translateX(-50%);top:4px;width:400px;height:400px}
 """
 
 def slide(p, s, i, n):
