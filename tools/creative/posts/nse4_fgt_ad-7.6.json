@@ -1,0 +1,88 @@
+{
+ "vendor": "Fortinet",
+ "code": "NSE4_FGT_AD-7.6",
+ "theme": "countdown",
+ "art": "calendar",
+ "cta_art": "firewall",
+ "date": [
+  "FEB",
+  "28",
+  "2027"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "LAST CALL: NSE 4",
+   "title": "FortiOS 7.6 exam is *ending*",
+   "sub": "February 28, 2027 is the last day it is available."
+  },
+  {
+   "type": "compare",
+   "title": "7.6 or 8.0?",
+   "left": {
+    "tag": "Available until Feb 28, 2027",
+    "head": "FortiOS 7.6",
+    "text": "50–55 questions in 100 minutes. Take it if you are nearly ready."
+   },
+   "right": {
+    "tag": "Available now",
+    "head": "FortiOS 8.0",
+    "text": "50–60 questions in 100 minutes. Better if you are just starting."
+   }
+  },
+  {
+   "type": "bars",
+   "title": "What 7.6 covers",
+   "items": [
+    [
+     "Content inspection",
+     "25–30%"
+    ],
+    [
+     "Deployment & system config",
+     "20–25%"
+    ],
+    [
+     "Firewall policies & auth",
+     "20–25%"
+    ],
+    [
+     "Routing",
+     "10–15%"
+    ],
+    [
+     "VPNs",
+     "10–15%"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Your final review",
+   "items": [
+    [
+     "Inspection profiles",
+     "Web filter, application control, antivirus and IPS."
+    ],
+    [
+     "Policies and NAT",
+     "SNAT, DNAT with VIPs, and FSSO."
+    ],
+    [
+     "High availability",
+     "Set up an FGCP cluster and test failover."
+    ],
+    [
+     "SD-WAN and IPsec",
+     "Static routes and redundant tunnels."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Book it, then *drill it*",
+   "text": "Practice FortiOS 7.6 questions with explanations."
+  }
+ ],
+ "caption": "Taking the FortiOS 7.6 Administrator exam? ⏳ It's available until February 28, 2027.\n\nExpect 50–55 questions in 100 minutes.\n\nContent inspection is the biggest topic at 25–30%.\n\nSwipe for study tips, then practice at www.certsclub.com\n\n#Fortinet #NSE4 #FortiGate #CertsClub"
+}

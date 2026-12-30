@@ -1,0 +1,84 @@
+{
+ "vendor": "CompTIA",
+ "code": "SY0-701",
+ "theme": "beam",
+ "art": "shield",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Security+ update",
+   "title": "SY0-701 is *retiring*",
+   "sub": "The next version is already out. Here is how to choose.",
+   "chip": "English exam ends June 11, 2027"
+  },
+  {
+   "type": "compare",
+   "title": "Which one should you take?",
+   "left": {
+    "tag": "Security+ V7",
+    "head": "SY0-701",
+    "text": "Best if you are already studying. Book well before June 11, 2027."
+   },
+   "right": {
+    "tag": "Security+ V8",
+    "head": "New version",
+    "text": "Worth a look if you have not started yet. Check its objectives first."
+   }
+  },
+  {
+   "type": "bars",
+   "title": "What SY0-701 tests",
+   "items": [
+    [
+     "Security operations",
+     "28%"
+    ],
+    [
+     "Threats, vulnerabilities & mitigations",
+     "22%"
+    ],
+    [
+     "Program management & oversight",
+     "20%"
+    ],
+    [
+     "Security architecture",
+     "18%"
+    ],
+    [
+     "General security concepts",
+     "12%"
+    ]
+   ]
+  },
+  {
+   "type": "facts",
+   "title": "Know the format",
+   "items": [
+    [
+     "Questions",
+     "Max 90"
+    ],
+    [
+     "Time",
+     "90 min"
+    ],
+    [
+     "Passing score",
+     "750"
+    ],
+    [
+     "Score scale",
+     "100–900"
+    ]
+   ],
+   "note": "Expect multiple-choice and performance-based questions."
+  },
+  {
+   "type": "cta",
+   "title": "Already studying? *Finish it.*",
+   "text": "Practice SY0-701 questions with explanations."
+  }
+ ],
+ "caption": "Studying for Security+ SY0-701? 🔐 Check your dates.\n\nThe English exam retires June 11, 2027, and V8 is already available.\n\nSecurity Operations is the largest domain at 28%.\n\nWhich domain is hardest for you? Practice at www.certsclub.com\n\n#SecurityPlus #SY0701 #CompTIA #CertsClub"
+}

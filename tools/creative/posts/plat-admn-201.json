@@ -1,0 +1,86 @@
+{
+ "vendor": "Salesforce",
+ "code": "Plat-Admn-201",
+ "theme": "poster",
+ "art": "books",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Platform Administrator",
+   "title": "Study the *17%* first",
+   "sub": "Data and analytics carries the most weight. Start there."
+  },
+  {
+   "type": "bars",
+   "title": "Where the weight is",
+   "items": [
+    [
+     "Data & Analytics Management",
+     "17%"
+    ],
+    [
+     "Configuration & Setup",
+     "15%"
+    ],
+    [
+     "Object Manager & App Builder",
+     "15%"
+    ],
+    [
+     "Automation",
+     "15%"
+    ],
+    [
+     "Sales & Marketing Apps",
+     "10%"
+    ],
+    [
+     "Service & Support Apps",
+     "10%"
+    ],
+    [
+     "Productivity & Collaboration",
+     "10%"
+    ],
+    [
+     "Agentforce",
+     "8%"
+    ]
+   ]
+  },
+  {
+   "type": "bignum",
+   "num": "62%",
+   "title": "Four sections make up most of the exam",
+   "text": "Data, Setup, Object Manager and Automation add up to 62%. Know these four well before the rest."
+  },
+  {
+   "type": "facts",
+   "title": "Exam day numbers",
+   "items": [
+    [
+     "Scored questions",
+     "60"
+    ],
+    [
+     "Time",
+     "105 min"
+    ],
+    [
+     "Exam fee",
+     "$200"
+    ],
+    [
+     "Unscored questions",
+     "Up to 5"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ready to *test* yourself?",
+   "text": "Practice Plat-Admn-201 questions with explanations."
+  }
+ ],
+ "caption": "Want to become a Salesforce Platform Administrator? ☁️\n\nPlat-Admn-201 has 60 scored questions in 105 minutes and costs $200.\n\nStart with Data and Analytics Management. At 17%, it's the biggest section.\n\nSwipe for the full breakdown, then practice at www.certsclub.com\n\n#Salesforce #SalesforceAdmin #PlatAdmn201 #CertsClub"
+}

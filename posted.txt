@@ -11,10 +11,10 @@ NCP-ADS | 2026-11-09 night (new caption)
 NCP-ARI | 2026-11-09 night (new caption)
 NCP-OUSD | 2026-11-09 night (new caption)
 NCP-IB | skipped (retired by NVIDIA, replaced by NCP-AIN)
-Plat-Admn-201 | 2026-12-31 10:00 (rescheduled; the November attempt never published)
-AZ-104 | 2027-01-01 10:00 (rescheduled; the November attempt never published)
-SY0-701 | 2027-01-02 10:00 (rescheduled; the November attempt never published)
-NSE4_FGT_AD-7.6 | 2027-01-03 10:00 (rescheduled; the November attempt never published)
+Plat-Admn-201 | 2026-12-30 22:00 | poster | books
+AZ-104 | 2026-12-31 10:00 | notes | cloud
+SY0-701 | 2026-12-31 13:00 | beam | shield
+NSE4_FGT_AD-7.6 | 2026-12-31 16:00 | countdown | calendar
 NetSec-Pro | skipped (exam format, duration and price not published on any official Palo Alto Networks page; only domain weights verifiable)
 2V0-17.25 | skipped (Broadcom exam guide publishes no domain weights; format verified: 60 Qs, 135 min, $250)
 200-301 | 2026-11-20 22:15 (moved up, post-all-now)

@@ -1,0 +1,86 @@
+{
+ "vendor": "Microsoft",
+ "code": "AZ-104",
+ "theme": "notes",
+ "art": "cloud",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Study smarter",
+   "title": "4 *AZ-104* habits to drop today",
+   "sub": "Small changes that make your study time count."
+  },
+  {
+   "type": "list",
+   "title": "Stop doing *this*",
+   "items": [
+    [
+     "Reading without a lab",
+     "Build each service once in a test subscription."
+    ],
+    [
+     "Skipping identity",
+     "Entra ID and governance are 20–25% of the exam."
+    ],
+    [
+     "Memorising every price tier",
+     "Learn when to pick a service instead."
+    ],
+    [
+     "Saving practice tests for last",
+     "Use them early to find weak areas."
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Match time to *weight*",
+   "items": [
+    [
+     "Identities & governance",
+     "20–25%"
+    ],
+    [
+     "Compute resources",
+     "20–25%"
+    ],
+    [
+     "Storage",
+     "15–20%"
+    ],
+    [
+     "Virtual networking",
+     "15–20%"
+    ],
+    [
+     "Monitor & maintain",
+     "10–15%"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Your first *lab list*",
+   "items": [
+    [
+     "Create users and assign roles",
+     "Then test what each role can do."
+    ],
+    [
+     "Peer two virtual networks",
+     "Block one port with an NSG."
+    ],
+    [
+     "Deploy a VM and back it up",
+     "Then practise restoring it."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Find your *weak spots*",
+   "text": "Practice AZ-104 questions with explanations."
+  }
+ ],
+ "caption": "New year, new Azure certification? 🎯\n\nAZ-104 covers identity, storage, compute, networking and monitoring.\n\nIdentity and compute carry the most weight, at 20–25% each.\n\nSave this for your study plan. Practice questions: www.certsclub.com\n\n#AZ104 #MicrosoftAzure #AzureAdministrator #CertsClub"
+}
