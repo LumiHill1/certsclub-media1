@@ -1,0 +1,91 @@
+{
+ "vendor": "ISC2",
+ "code": "AI Security",
+ "theme": "night",
+ "art": "chip",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ISC2 certification news",
+   "title": "An *AI security* cert is on its way",
+   "sub": "The pilot exam is running now. Launch is not expected until 2027."
+  },
+  {
+   "type": "list",
+   "title": "Six domains in the *pilot*",
+   "items": [
+    [
+     "AI security fundamentals",
+     ""
+    ],
+    [
+     "Governance, ethics, risk, compliance",
+     ""
+    ],
+    [
+     "Data, privacy and model security",
+     ""
+    ],
+    [
+     "Architecture, engineering and IAM",
+     ""
+    ],
+    [
+     "Operations and incident response",
+     ""
+    ],
+    [
+     "Threats, testing and lifecycle",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "facts",
+   "title": "The pilot *exam*",
+   "items": [
+    [
+     "Questions",
+     "160"
+    ],
+    [
+     "Time",
+     "3 hours"
+    ],
+    [
+     "Pilot price",
+     "Free"
+    ],
+    [
+     "Language",
+     "English"
+    ]
+   ],
+   "note": "Pilot sign-ups have closed. The final exam may be different."
+  },
+  {
+   "type": "list",
+   "title": "Start *now*",
+   "items": [
+    [
+     "Learn the six domains",
+     "ISC2 has published the pilot outline."
+    ],
+    [
+     "Try a certificate",
+     "ISC2 has four AI Security Practitioner certificates."
+    ],
+    [
+     "Build your base",
+     "AI topics already appear in all nine ISC2 exams."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Get ready *early*",
+   "text": "Practice AI security questions with explanations."
+  }
+ ],
+ "caption": "ISC2 is building a certification just for AI security. 🤖\n\nThe pilot exam started in December, and launch is not expected until 2027. ISC2 has not announced the final name yet.\n\nSix domains, 160 pilot questions, 3 hours. Swipe to see what it covers.\n\nWould you take it? Start preparing at www.certsclub.com\n\n#ISC2 #AISecurity #CyberSecurity #CertsClub"
+}
