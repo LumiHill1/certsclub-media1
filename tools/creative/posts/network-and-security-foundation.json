@@ -1,0 +1,79 @@
+{
+ "vendor": "WGU",
+ "code": "Network and Security - Foundations",
+ "theme": "transit",
+ "art": "network",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "WGU Networking",
+   "title": "Follow *one packet* across the network",
+   "sub": "Four stops between your laptop and a website."
+  },
+  {
+   "type": "list",
+   "title": "The *route*",
+   "items": [
+    [
+     "Your laptop",
+     "The site is on another network, so it sends to the default gateway."
+    ],
+    [
+     "The switch",
+     "Reads the MAC address and forwards inside the local network."
+    ],
+    [
+     "The firewall",
+     "Checks its rules, then allows or blocks the traffic."
+    ],
+    [
+     "The router",
+     "Reads the IP address and picks the path to the next network."
+    ]
+   ]
+  },
+  {
+   "type": "facts",
+   "title": "Numbers on the *map*",
+   "items": [
+    [
+     "Most switches",
+     "Layer 2"
+    ],
+    [
+     "Routers",
+     "Layer 3"
+    ],
+    [
+     "MAC address",
+     "48 bits"
+    ],
+    [
+     "IPv4 address",
+     "32 bits"
+    ]
+   ],
+   "note": "Layers are from the OSI model. Some switches also work at layer 3."
+  },
+  {
+   "type": "compare",
+   "title": "Two addresses, *two jobs*",
+   "left": {
+    "tag": "MAC address",
+    "head": "Local delivery",
+    "text": "Gets data to the right device on the same network."
+   },
+   "right": {
+    "tag": "IP address",
+    "head": "The full trip",
+    "text": "Gets data from one network to another."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Can you *draw* the route?",
+   "text": "Practice WGU Network and Security - Foundations questions with explanations."
+  }
+ ],
+ "caption": "What happens between your laptop and a website? 🚇\n\nSwitches move traffic inside your network using MAC addresses. Routers send it on to other networks using IP addresses. A firewall decides what may pass.\n\nTry sketching the path without looking. It's a quick self-test for Network and Security - Foundations at WGU.\n\nKeep practicing: www.certsclub.com\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #Networking #CyberSecurity #CertsClub"
+}
