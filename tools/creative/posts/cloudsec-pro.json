@@ -1,0 +1,14 @@
+{
+ "vendor": "Palo Alto Networks",
+ "code": "Cloud Security Professional",
+ "theme": "night",
+ "art": "cloud",
+ "slides": [
+  {"type": "cover", "kicker": "Cloud Security Professional", "title": "Good settings are *only half* the job", "sub": "Posture and runtime security do different work."},
+  {"type": "compare", "title": "Two halves of *cloud security*", "left": {"tag": "Posture (CSPM)", "head": "Is it set up safely?", "text": "Checks cloud settings against policies and flags what is wrong."}, "right": {"tag": "Runtime (CWPP)", "head": "Is it under attack?", "text": "Protects running hosts, containers and serverless functions."}},
+  {"type": "list", "title": "Which one *catches it?*", "items": [["A public Kubernetes endpoint", "Posture. It is a risky setting."], ["An API key that is never rotated", "Posture. It breaks a policy."], ["Strange behavior in a container", "Runtime. The workload is already running."]]},
+  {"type": "facts", "title": "What to *study*", "items": [["Cloud platform", "Cortex"], ["Protect", "Runtime"], ["Secure", "Apps"], ["Check", "Posture"]], "note": "The platform is Cortex Cloud. SOC processes are on the official list too."},
+  {"type": "cta", "title": "Cover *both halves*", "text": "Practice Cloud Security Professional questions with explanations."}
+ ],
+ "caption": "Every setting in your cloud account passes its check. ☁️ Are you safe? Not yet.\n\nSafe settings lower the risk. They don't stop an attack on a workload that is already running. You need two kinds of protection.\n\n🧱 Posture security (CSPM) asks \"is it set up safely?\"\n\n* A Kubernetes endpoint open to the public\n* An API key that is not rotated on schedule\n* A resource that breaks a compliance rule\n\n🚨 Runtime security (CWPP) asks \"is something bad happening now?\"\n\n* Protects virtual machines, containers and serverless functions\n* Looks for unusual behavior and known threats\n* Can respond by isolating or stopping a workload\n\n🎓 The Palo Alto Networks Cloud Security Professional certification covers both, along with application security, the Cortex Cloud platform and SOC processes.\n\n🧪 Revision game: write ten cloud risks on cards, then sort them into posture or runtime.\n\n📖 Get exam-style practice at https://www.certsclub.com/\n\n💬 Which side does your team handle better today? Tell us why.\n\n#PaloAltoNetworks #CloudSecurity #CortexCloud #CSPM #CertsClub"
+}
