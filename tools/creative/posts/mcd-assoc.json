@@ -1,0 +1,14 @@
+{
+ "vendor": "Salesforce",
+ "code": "MuleSoft Integration Foundations",
+ "theme": "notes",
+ "art": "network",
+ "slides": [
+  {"type": "cover", "kicker": "MuleSoft from zero", "title": "Three APIs, *one order*", "sub": "See what happens when a customer taps Track my order."},
+  {"type": "list", "title": "Follow *the tap*", "items": [["Experience API", "Gives the mobile app the data in the shape it needs."], ["Process API", "Combines the customer details with the order details."], ["System APIs", "Connect straight to the core systems, such as the CRM and the online shop."]]},
+  {"type": "compare", "title": "Why not *one big API?*", "left": {"tag": "Everything in one", "head": "Hard to change", "text": "Swap the CRM and you may have to rework the app connection too."}, "right": {"tag": "Three layers", "head": "Easy to reuse", "text": "Swap the CRM and update its System API. Other apps can use the same pieces."}},
+  {"type": "facts", "title": "The exam, *in short*", "items": [["Exam price", "$75"], ["Retake", "Free"], ["Japan price", "¥10,000"], ["API layers to know", "3"]], "note": "US price in dollars. Both prices are before tax."},
+  {"type": "cta", "title": "Learn the *layers* first", "text": "Practice MuleSoft Integration Foundations questions with explanations."}
+ ],
+ "caption": "A customer taps \"Track my order\". 📱 Behind that one tap, three kinds of API can be working together.\n\n🪜 From the app down to the data:\n\n* Experience API: hands the app its data in the right format\n* Process API: joins customer data and order data\n* System API: talks directly to a core system, such as a CRM, an ERP or a database\n\nMuleSoft calls this API-led connectivity.\n\n♻️ Why teams split the work:\n\n* A change in one system stays close to its own System API\n* The same Process API can serve a website, an app and a call center\n\n🎟️ The exam: Salesforce Certified MuleSoft Integration Foundations costs US$75 before tax, and the retake is free. It suits people who know the core integration terms and work with a MuleSoft project team.\n\n✍️ Practice idea: choose an app on your phone and sketch its three layers.\n\n📖 Then check your knowledge with the questions at https://www.certsclub.com/\n\n💬 Which app did you sketch? Tell us in a comment.\n\n#MuleSoft #Salesforce #APIs #Integration #CertsClub"
+}
