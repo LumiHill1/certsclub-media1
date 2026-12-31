@@ -131,3 +131,4 @@ MCD-Assoc | 2027-01-01 13:30 | notes | network
 IIA-IAP | 2027-01-01 15:00 | blocks | calendar
 CC | 2027-01-01 16:30 | beam | target
 Applied-Probability-and-Statistics | 2027-01-01 18:00 | comic | chart
+CloudSec-Pro | 2027-01-01 19:30 | night | cloud
