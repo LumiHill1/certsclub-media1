@@ -1,0 +1,14 @@
+{
+ "vendor": "WGU",
+ "code": "Digital Forensics in Cybersecurity",
+ "theme": "magazine",
+ "art": "database",
+ "slides": [
+  {"type": "cover", "kicker": "WGU digital forensics", "title": "Don't *switch it off* yet", "sub": "Some evidence disappears with the power."},
+  {"type": "list", "title": "Collect in *this order*", "items": [["Registers and cache", "Gone almost at once."], ["Memory and live tables", "Processes, routing and ARP cache."], ["Temporary files", "Easily changed or cleared."], ["Disk", "Stays after power off."], ["Logs, network layout, archives", "The least likely to vanish."]]},
+  {"type": "compare", "title": "On the *scene*", "left": {"tag": "Avoid", "head": "Trusting the machine", "text": "Its own programs may have been changed. Don't rely on them."}, "right": {"tag": "Do", "head": "Collect, then shut down", "text": "Finish collecting the evidence before you power off."}},
+  {"type": "facts", "title": "Chain of *custody*", "items": [["Who", "Had it"], ["When", "It moved"], ["Where", "It was found"], ["How", "It was stored"]], "note": "Write it down every time the evidence changes hands."},
+  {"type": "cta", "title": "Think like an *examiner*", "text": "Practice WGU Digital Forensics in Cybersecurity questions with explanations."}
+ ],
+ "caption": "A hacked laptop is on the desk, still running. 🕵️ Your first instinct is to turn it off. Wait!\n\nPowering down can erase evidence you will never get back. Investigators collect what fades fastest first. This is called the order of volatility.\n\n⏱️ From fastest to slowest to fade (RFC 3227):\n\n1. CPU registers and cache\n2. Memory, running processes, routing table and ARP cache\n3. Temporary file systems\n4. Disk\n5. Remote logs and monitoring data\n6. Physical setup and network layout\n7. Archived media\n\n📋 Chain of custody: keep a record of\n\n* Who found, collected and handled the evidence\n* When and where that happened\n* How it was stored and passed on\n\n🧩 Memory trick: start inside the processor and work your way out to the backup shelf.\n\n📖 Studying Digital Forensics in Cybersecurity at WGU? Test your knowledge at https://www.certsclub.com/\n\n💾 Save the list, cover it and try to write all seven steps.\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #DigitalForensics #DFIR #CyberSecurity #CertsClub"
+}
