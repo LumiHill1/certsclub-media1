@@ -43,7 +43,13 @@ Used for Workday tracks, WGU courses and any other exam without published figure
    - **Cover hook** (max about 6 words): a specific angle such as the biggest domain, a retirement date, a version choice, study habits, a lab list or a common mix-up. Never just the exam name.
    - Pick inner slides from bars, list, facts, compare, bignum. Vary the order and mix.
    - Use only verified official facts. No invented statistics, pass rates, testimonials or personal experience. No vendor logos.
-4. **Caption**: about 4 short lines plus hashtags. Vary the opening, order and wording; compare with the last 20 captions, including the others in this run, and do not reuse a sentence. Include one useful verified fact, say if the exam is retiring soon, and mention www.certsclub.com once. Use 3 to 5 relevant hashtags including #CertsClub. Examples: the files in `tools/creative/posts/`. Files in `tools/posts/` are older; do not copy their captions.
+4. **Caption** (owner's rule, 2026-12-31: long and detailed, never short). Aim for about 120 to 180 words, laid out with emojis, blank lines and bullet lists:
+   - An opening hook naming the exam or course.
+   - An exam format line and the topics with weights, when official figures exist. For concept posts, teach the idea in two short bulleted sections instead.
+   - A study tip or a "how to prepare" list, and the retirement date if there is one.
+   - One link line with https://www.certsclub.com/, then a line asking people to save, share or comment.
+   - Exactly 5 relevant hashtags including #CertsClub. Instagram and Metricool limit posts to 5 since December 2025, so do not add more unless the owner says so. Put other keywords naturally in the text.
+   - Vary the opening, section headings, order, emojis and closing line; compare with the last 20 captions, including the others in this run, and do not reuse a sentence. Use only verified facts. Examples: the "caption" fields in `tools/creative/posts/`, except introduction-to-cryptography, az-104 and plat-admn-201, which are too short. Files in `tools/posts/` have the old repeated wording; do not copy them.
 5. **Render**: `python3 tools/creative/render.py tools/creative/posts/<code>.json creative/<code-lower>`. It uses Playwright with Chromium and the fonts in `tools/creative/fonts/`. If it prints OVERFLOW, shorten the text and render again. View every slide at full size and fix anything crowded, cut off or misspelled. `tools/render.py` is the old plain design; do not use it.
 6. **Push** slides and JSON to `main`. Build image URLs with the full commit SHA to avoid stale caches: `https://raw.githubusercontent.com/LumiHill1/certsclub-media1/<sha>/creative/<code-lower>/slideN.jpg`. Check that all 5 return HTTP 200.
 7. **Schedule** each as a 5-image Instagram POST, autoPublish true, in tomorrow's open slots, earliest first. Leave posts that are already scheduled alone. Read them back with `getScheduledPosts` to confirm.
