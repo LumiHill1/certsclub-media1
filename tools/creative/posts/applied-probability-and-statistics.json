@@ -1,0 +1,14 @@
+{
+ "vendor": "WGU",
+ "code": "Applied Probability and Statistics",
+ "theme": "comic",
+ "art": "chart",
+ "slides": [
+  {"type": "cover", "kicker": "WGU statistics", "title": "10% three times *isn't 30%*", "sub": "Three servers, each with a 10% chance of failing today. What are the odds that at least one goes down?"},
+  {"type": "list", "title": "Flip *the question*", "items": [["One server stays up", "1 − 0.10 = 0.90"], ["All three stay up", "0.90 × 0.90 × 0.90 = 0.729"], ["At least one fails", "1 − 0.729 = 0.271"]]},
+  {"type": "bignum", "num": "27.1%", "title": "Close to 30%, *but lower*", "text": "Adding the chances counts a day twice if two servers fail, and three times if all fail."},
+  {"type": "compare", "title": "Spot the *key words*", "left": {"tag": "\"All of them\"", "head": "Multiply", "text": "Works when events are independent, so one does not affect another."}, "right": {"tag": "\"At least one\"", "head": "1 minus none", "text": "Find the chance that none happen, then take it away from 1."}},
+  {"type": "cta", "title": "Try it with *10 servers*", "text": "Practice WGU Applied Probability and Statistics questions with explanations."}
+ ],
+ "caption": "Three servers. Each has a 10% chance of failing today. Is the chance of at least one failure 30%? 🎲\n\nIt feels right, but adding counts some days more than once. Turn the question around instead.\n\n🔢 Work it out in three lines:\n\n* One server stays up: 1 − 0.10 = 0.90\n* All three stay up: 0.90 × 0.90 × 0.90 = 0.729\n* At least one fails: 1 − 0.729 = 0.271, or 27.1%\n\n🗝️ Words that tell you what to do:\n\n* \"All of them\" with independent events: multiply\n* \"At least one\": find the chance of none, then subtract it from 1\n\n⚠️ Watch out: this only works if the servers fail independently. If they share one power supply, a single fault could take down all three.\n\n🏋️ Your turn: try it with 10 servers. (Answer: about 65%.)\n\n📖 Taking Applied Probability and Statistics at WGU? More worked questions are at https://www.certsclub.com/\n\n💬 Did you guess 30% first? Be honest in the comments!\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #Statistics #Probability #MathHelp #CertsClub"
+}
