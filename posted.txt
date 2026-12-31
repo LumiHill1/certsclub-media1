@@ -127,3 +127,4 @@ Workday-Pro-Integrations | skipped (Workday is retiring it and points to Workday
 Web-Development-Foundation | 2027-01-01 09:00 | poster | code
 Apprentice | 2027-01-01 10:30 | sunrise | shield
 Workday-Pro-HCM-Reporting | 2027-01-01 12:00 | terminal | chart
+MCD-Assoc | 2027-01-01 13:30 | notes | network
