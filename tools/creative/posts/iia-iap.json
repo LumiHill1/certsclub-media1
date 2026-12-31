@@ -1,0 +1,15 @@
+{
+ "vendor": "IIA",
+ "code": "Internal Audit Practitioner",
+ "theme": "blocks",
+ "art": "calendar",
+ "date": ["JAN", "4", "2027"],
+ "slides": [
+  {"type": "cover", "kicker": "Internal Audit Practitioner (IAP)", "title": "IAP prices change *January 4*", "sub": "Thinking of applying? Read this first."},
+  {"type": "facts", "title": "Prices *until then*", "items": [["Exam, IIA member", "$310"], ["Exam, non-member", "$445"], ["Exam, student", "$165"], ["Application, from", "$45"]], "note": "Application: student $45, member $120, non-member $240. All in US dollars."},
+  {"type": "bars", "title": "What the exam *covers*", "items": [["Foundations of internal auditing", "35%"], ["Governance, risk and control", "30%"], ["Ethics and professionalism", "20%"], ["Fraud risks", "15%"]], "note": "125 multiple-choice questions in 150 minutes."},
+  {"type": "list", "title": "Is it *for you?*", "items": [["No degree needed", "Open to students, new auditors and people without a bachelor's degree."], ["One exam", "It is the same exam as CIA Part 1."], ["Two years to finish", "The clock starts when you are approved."]]},
+  {"type": "cta", "title": "Ready for your *first step?*", "text": "Practice IAP and CIA Part 1 questions with explanations."}
+ ],
+ "caption": "Heads up, future internal auditors: IIA certification prices change on January 4, 2027. 📅\n\nIf the Internal Audit Practitioner (IAP) is on your list, compare the prices before you apply.\n\n💵 Listed until then, in US dollars:\n\n* Exam: $310 member, $445 non-member, $165 student\n* Application: $120 member, $240 non-member, $45 student\n\n🧾 One exam, 125 multiple-choice questions, 150 minutes:\n\n* Foundations of internal auditing: 35%\n* Governance, risk management and control: 30%\n* Ethics and professionalism: 20%\n* Fraud risks: 15%\n\n🙋 Who can apply? Students, new auditors and people without a bachelor's degree. In the UK, Ireland and South Africa you need IIA membership first. After approval, you have two years to finish.\n\n🧠 Where to begin: the first two areas in the list make up 65% of the exam, so give them the most study time.\n\n📖 IAP uses the CIA Part 1 exam. Practice for it at https://www.certsclub.com/\n\n📤 Share this with a classmate or colleague before Monday.\n\n#InternalAudit #IIA #CIAExam #AuditCareers #CertsClub"
+}
