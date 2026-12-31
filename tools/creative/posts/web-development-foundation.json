@@ -1,0 +1,14 @@
+{
+ "vendor": "WGU",
+ "code": "Web Development Foundations",
+ "theme": "poster",
+ "art": "code",
+ "slides": [
+  {"type": "cover", "kicker": "WGU web development", "title": "Why is your box *too wide?*", "sub": "You typed 300px. The browser drew 350px."},
+  {"type": "bignum", "num": "350", "title": "The browser *added it up*", "text": "300 width + 20 + 20 padding + 5 + 5 border = 350 pixels."},
+  {"type": "compare", "title": "Two ways to *measure*", "left": {"tag": "The default", "head": "content-box", "text": "Width covers the content only. Padding and border are added on top."}, "right": {"tag": "The easy fix", "head": "border-box", "text": "Width covers content, padding and border. Your 300px box stays 300px."}},
+  {"type": "list", "title": "The box, *inside out*", "items": [["Content", "Your text or image."], ["Padding", "Space between the content and the border."], ["Border", "The line around the padding."], ["Margin", "Space outside the box. Never part of the width."]]},
+  {"type": "cta", "title": "Build it. *Measure it.*", "text": "Practice WGU Web Development Foundations questions with explanations."}
+ ],
+ "caption": "You set a box to 300px wide, but it takes up 350px on the page. Is CSS broken? 📦\n\nNo. By default, the browser measures only the content and adds the rest on top.\n\n🧮 The sum:\n\n* 300px width\n* plus 20px padding on the left and 20px on the right\n* plus a 5px border on each side\n* equals 350px\n\n🛠️ The one-line fix: box-sizing: border-box;\n\n* Padding and border now fit inside your 300px\n* The content area shrinks to 250px\n* Margin still sits outside, whichever setting you use\n\n🔬 See it for yourself: right-click any element in your browser, choose Inspect, and look for the box model diagram. Change the padding and watch the total move.\n\n📖 Studying Web Development Foundations at WGU? You can practice HTML and CSS questions at https://www.certsclub.com/\n\n💬 Which CSS surprise got you first: width, margins or centering? Drop it in the comments.\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #CSS #HTML #WebDevelopment #CertsClub"
+}
