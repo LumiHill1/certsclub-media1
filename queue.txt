@@ -1,6 +1,5 @@
 # CertsClub Instagram queue: add one exam code per line (optionally "CODE | Exam name").
 # The daily CertsClub task turns up to TEN lines per run into carousels, schedules them, then moves them to posted.txt.
-CC | ISC2: CC
 Applied-Probability-and-Statistics | WGU course: Applied Probability and Statistics
 CloudSec-Pro | Palo Alto Networks: Cloud Security Professional
 Digital-Forensics-in-Cybersecurity | WGU course: Digital Forensics in Cybersecurity
