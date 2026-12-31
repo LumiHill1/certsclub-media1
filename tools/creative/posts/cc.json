@@ -1,0 +1,14 @@
+{
+ "vendor": "ISC2",
+ "code": "Certified in Cybersecurity (CC)",
+ "theme": "beam",
+ "art": "target",
+ "slides": [
+  {"type": "cover", "kicker": "ISC2 CC", "title": "Are your CC notes *out of date?*", "sub": "The exam outline changed on September 1, 2026."},
+  {"type": "list", "title": "The five domains *now*", "items": [["Security Principles", "The core ideas behind every control."], ["Security Governance", "Risk, compliance, redundancy and awareness."], ["IAM Concepts", "Who gets access, and to what."], ["Networking and Cloud Security", "Networks, their design and the cloud."], ["Operations and Incident Response", "Daily security work and handling incidents."]]},
+  {"type": "compare", "title": "Two to *check first*", "left": {"tag": "Domain 2", "head": "Security Governance", "text": "GRC planning, redundancy, awareness and measuring how well security works."}, "right": {"tag": "Domain 4", "head": "Networking and Cloud", "text": "Network security, network architecture and cloud security."}},
+  {"type": "bignum", "num": "0", "title": "Years of *experience needed*", "text": "ISC2 asks for no work experience for CC. It is made for people starting out."},
+  {"type": "cta", "title": "Study the *current* outline", "text": "Practice ISC2 CC questions with explanations."}
+ ],
+ "caption": "Using an older CC study guide? 🎯 Check its date before you go any further.\n\nISC2 updated the Certified in Cybersecurity exam outline on September 1, 2026. It now puts more focus on governance, cloud security and threat intelligence.\n\n🗂️ The five current domains:\n\n* Security Principles\n* Security Governance\n* Identity and Access Management (IAM) Concepts\n* Networking and Cloud Security Concepts\n* Security Operations and Incident Response\n\n✅ A 10-minute check for your notes:\n\n* Open the official outline on the ISC2 website\n* Tick each numbered topic your guide already covers\n* Mark the gaps, starting with governance, risk and compliance (GRC) and cloud security\n* Study the gaps before you review what you already know\n\n🌱 New to the field? CC has no work experience requirement, so you can start from zero.\n\n📖 Find CC practice questions with clear explanations at https://www.certsclub.com/\n\n🔖 Save the domain list, and tell us which one you are studying this week.\n\n#ISC2 #CertifiedInCybersecurity #CyberSecurityCareers #InfoSec #CertsClub"
+}
