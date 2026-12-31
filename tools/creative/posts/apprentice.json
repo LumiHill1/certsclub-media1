@@ -1,0 +1,14 @@
+{
+ "vendor": "Palo Alto Networks",
+ "code": "Cybersecurity Apprentice",
+ "theme": "sunrise",
+ "art": "shield",
+ "slides": [
+  {"type": "cover", "kicker": "New to cybersecurity?", "title": "Virus, worm or *Trojan?*", "sub": "Three words people mix up all the time."},
+  {"type": "list", "title": "How each one *behaves*", "items": [["Virus", "Spreads by inserting itself into other programs or files."], ["Worm", "A complete program that copies itself, usually with no help from a user."], ["Trojan horse", "Looks harmless but hides a bad purpose. It does not copy itself."]]},
+  {"type": "compare", "title": "Two questions *sort them*", "left": {"tag": "Question 1", "head": "Does it copy itself?", "text": "No: it is a Trojan. Yes: go to question 2."}, "right": {"tag": "Question 2", "head": "Does it need a host?", "text": "Yes: it is a virus. No: it is a worm."}},
+  {"type": "bignum", "num": "6", "title": "Topic areas *to learn*", "text": "Cybersecurity, network basics, endpoint security, network security, cloud security and security operations."},
+  {"type": "cta", "title": "Start with the *basics*", "text": "Practice Cybersecurity Apprentice questions with explanations."}
+ ],
+ "caption": "Not every bad file is a virus. 🦠 If you are starting out in cybersecurity, learn these three names first.\n\n🧬 Who does what:\n\n* Virus: spreads by inserting itself into other programs or files\n* Worm: a complete program that spreads by itself, usually without a user doing anything\n* Trojan horse: pretends to be something useful, hides a harmful purpose and does not copy itself\n\n🧭 A quick way to tell them apart:\n\n* Does it copy itself? If not, think Trojan.\n* Does it need a host file or program? If so, think virus. If not, think worm.\n\n🎓 About the certification: Palo Alto Networks Cybersecurity Apprentice is a foundational exam for students, career changers and non-technical professionals. It covers cybersecurity, networks, endpoints, cloud and security operations.\n\n📝 Prepare in this order: read the official datasheet, mark the topics you can't explain in one sentence, and study those first.\n\n📖 Try beginner-friendly practice questions at https://www.certsclub.com/\n\n👥 Know someone who wants to move into security? Send them this post.\n\n#PaloAltoNetworks #CyberSecurity #Malware #InfoSec #CertsClub"
+}
