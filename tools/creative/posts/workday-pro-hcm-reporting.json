@@ -1,0 +1,14 @@
+{
+ "vendor": "Workday",
+ "code": "Pro HCM Reporting",
+ "theme": "terminal",
+ "art": "chart",
+ "slides": [
+  {"type": "cover", "kicker": "Workday HCM Reporting", "title": "Stop picking the *wrong report*", "sub": "Match the question to the report type first."},
+  {"type": "list", "title": "What do you *need?*", "items": [["A detailed list to share", "Advanced: sorting, filters, groups and totals."], ["Totals by group", "Matrix: summarizes data and lets you drill in."], ["Change over time", "Trending: headcount or attrition, for example."], ["Several sources in one", "Composite: joins and formats subreports."]]},
+  {"type": "facts", "title": "Inside a *composite*", "items": [["Data sources per subreport", "One"], ["Subreport types", "3"], ["What links them", "Control field"], ["Column types", "5"]], "note": "Subreports can be advanced, matrix or trending."},
+  {"type": "compare", "title": "Simple or *advanced?*", "left": {"tag": "Simple report", "head": "Quick look", "text": "Few options, made for occasional use. You can't share it."}, "right": {"tag": "Advanced report", "head": "Team use", "text": "Can be shared, and can pull fields from related business objects."}},
+  {"type": "cta", "title": "Build the *right* one", "text": "Practice Workday Pro HCM Reporting questions with explanations."}
+ ],
+ "caption": "\"Can you pull a report for me?\" 📊 Before you open Report Writer, work out what kind of answer the person needs.\n\n🔍 Match the request to the report type:\n\n* A detailed list the team can share: advanced\n* Totals by group, with drill-down: matrix\n* Headcount or attrition over time: trending\n* Data from several sources in one layout: composite\n\n🧱 How composite reports fit together:\n\n* Each subreport uses one data source\n* Subreports can be advanced, matrix or trending\n* A control field they share, such as cost center, ties them together\n\n⚙️ Remember the starting point: the data source you choose sets the primary business object, and that decides which fields you see first. If a field is missing, check the data source before you build a calculated field.\n\n📖 Working towards Workday Pro HCM Reporting? Practice questions are waiting at https://www.certsclub.com/\n\n💾 Keep this beside you for your next report request, and share it with your HRIS team.\n\n(Workday Pro is open to Workday customers and partners.)\n\n#Workday #WorkdayReporting #HRIS #HRAnalytics #CertsClub"
+}
