@@ -1,0 +1,14 @@
+{
+ "vendor": "SailPoint",
+ "code": "Identity Security Administrator",
+ "theme": "transit",
+ "art": "shield",
+ "slides": [
+  {"type": "cover", "kicker": "SailPoint certification", "title": "An exam with *no back button*", "sub": "And it can stop before the last question."},
+  {"type": "facts", "title": "The exam *at a glance*", "items": [["Questions, up to", "74"], ["Minutes, up to", "120"], ["Attempts", "2"], ["Valid for", "2 years"]], "note": "Online and proctored. You get a pass or fail result."},
+  {"type": "compare", "title": "Answer *one option* at a time", "left": {"tag": "The usual way", "head": "See all the options", "text": "Compare the answers side by side, then pick the best one."}, "right": {"tag": "This exam (DOMC)", "head": "Yes or no", "text": "Options appear one by one. Say if each is correct. You can't go back."}},
+  {"type": "list", "title": "Study the *biggest sections*", "items": [["Platform", "9 objectives"], ["Identity and lifecycle", "7 objectives"], ["Sources", "7 objectives"], ["Supporting governance", "6 objectives"]]},
+  {"type": "cta", "title": "Know it *before* you see it", "text": "Practice Identity Security Administrator questions with explanations."}
+ ],
+ "caption": "No back button. No skipping. No list of answers to compare. 🚦 The SailPoint Certified Identity Security Administrator exam works differently from most.\n\n🔄 How the questions work (DOMC format):\n\n* Options appear one at a time, in random order\n* You answer yes or no to each one\n* Every option must be right for the question to count\n* The exam ends by itself once you have enough right or wrong answers\n\n⏲️ Format: up to 74 questions | up to 120 minutes | online and proctored | 2 attempts\n\n🗃️ The largest sections by number of objectives:\n\n* Platform: 9\n* Identity and lifecycle management: 7\n* Sources: 7\n* Supporting governance: 6\n\n🎧 How to train for it: cover the answers in your practice questions and say the right one aloud before you look. You can't rely on ruling out the others here.\n\n📖 Start with the SailPoint questions at https://www.certsclub.com/\n\n📌 SailPoint suggests about 1 to 3 years of hands-on experience. Share this with a teammate who has booked a date.\n\n#SailPoint #IdentitySecurity #IAM #IdentityGovernance #CertsClub"
+}
