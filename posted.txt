@@ -125,3 +125,4 @@ Network-and-Security-Foundation | 2026-12-31 21:00 | transit | network
 Data-Management-Foundations | 2026-12-31 22:30 | stamp | database
 Workday-Pro-Integrations | skipped (Workday is retiring it and points to Workday Pro Workday Orchestrate Developer instead; could not confirm it is still open)
 Web-Development-Foundation | 2027-01-01 09:00 | poster | code
+Apprentice | 2027-01-01 10:30 | sunrise | shield

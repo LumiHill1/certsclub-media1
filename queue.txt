@@ -1,6 +1,5 @@
 # CertsClub Instagram queue: add one exam code per line (optionally "CODE | Exam name").
 # The daily CertsClub task turns up to TEN lines per run into carousels, schedules them, then moves them to posted.txt.
-Apprentice | Palo Alto Networks: Cybersecurity Apprentice
 Workday-Pro-HCM-Reporting
 MCD-Assoc | MuleSoft: Salesforce Certified MuleSoft Integration Foundations (confirm this is the successor)
 IIA-IAP | IIA: Internal Audit Practitioner
