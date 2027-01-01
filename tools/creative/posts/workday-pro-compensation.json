@@ -1,0 +1,14 @@
+{
+ "vendor": "Workday",
+ "code": "Pro Compensation",
+ "theme": "magazine",
+ "art": "chart",
+ "slides": [
+  {"type": "cover", "kicker": "Workday Pro Compensation", "title": "Two matches, *blank pay*", "sub": "Why Workday doesn't always fill it in."},
+  {"type": "list", "title": "What must *line up*", "items": [["Package", "The worker is eligible for one package."], ["Grade", "The worker is eligible for a grade in that package."], ["Plan", "The worker is eligible for a plan in that package."]], "note": "All three match? Workday fills in the compensation."},
+  {"type": "compare", "title": "One match *or two?*", "left": {"tag": "Eligible for one package", "head": "It fills in", "text": "The matching grade and plans appear during the hire or job change."}, "right": {"tag": "Eligible for two packages", "head": "It stays empty", "text": "Workday does not choose for you. Someone must select the package."}},
+  {"type": "facts", "title": "Know the *building blocks*", "items": [["A pay range", "Grade"], ["A local range", "Profile"], ["A type of pay", "Plan"], ["A bundle of these", "Package"]], "note": "Grade profiles set pay ranges for different locations."},
+  {"type": "cta", "title": "Master the *rules*", "text": "Practice Workday Pro Compensation questions with explanations."}
+ ],
+ "caption": "You start a hire in Workday and the compensation section is blank. 🫥 The worker qualifies for a package. They qualify for two, in fact, and that's the problem.\n\nWhen a worker matches more than one package or grade, Workday fills in nothing. You have to choose.\n\n🔍 Check these when pay doesn't default:\n\n* Do two eligibility rules overlap for this worker?\n* Is the plan part of the package, or does it stand alone?\n* Is the worker eligible for the package, the grade and the plan?\n\n📌 One exception to remember: default compensation set on the position overrides the eligibility rules.\n\n🧱 Quick vocabulary:\n\n* Grade: the pay range for a job or level\n* Grade profile: a local version of that range, such as another currency\n* Plan: salary, hourly, allowance, bonus and more\n* Package: groups grades and plans together\n\n👥 Workday Pro certifications are for Workday customers and partners.\n\n📖 Getting ready for Workday Pro Compensation? Visit https://www.certsclub.com/ for practice questions.\n\n🔖 Save this checklist for the next blank screen.\n\n#Workday #WorkdayHCM #Compensation #HRIS #CertsClub"
+}
