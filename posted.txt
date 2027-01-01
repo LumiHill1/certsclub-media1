@@ -134,3 +134,4 @@ Applied-Probability-and-Statistics | 2027-01-01 18:00 | comic | chart
 CloudSec-Pro | 2027-01-01 19:30 | night | cloud
 Digital-Forensics-in-Cybersecurity | 2027-01-01 21:00 | magazine | database
 Identity-Security-Administrator | 2027-01-01 22:30 | transit | shield
+Workday-Pro-Recruiting | 2027-01-02 09:00 | stamp | target
