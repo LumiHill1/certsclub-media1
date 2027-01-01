@@ -1,0 +1,14 @@
+{
+ "vendor": "WGU",
+ "code": "Introduction to IT",
+ "theme": "comic",
+ "art": "network",
+ "slides": [
+  {"type": "cover", "kicker": "New to IT at WGU?", "title": "100 Mbps but *only 12.5?*", "sub": "Your internet isn't broken. Look at the letter b."},
+  {"type": "compare", "title": "Small b, *big B*", "left": {"tag": "b = bit", "head": "Network speed", "text": "A single 0 or 1. Speeds use Mbps, or megabits per second."}, "right": {"tag": "B = byte", "head": "File size", "text": "A group of 8 bits. Files use MB, or megabytes."}},
+  {"type": "bignum", "num": "÷ 8", "title": "Turn bits *into bytes*", "text": "100 megabits per second ÷ 8 = 12.5 megabytes per second."},
+  {"type": "list", "title": "How long for *a 1 GB file?*", "items": [["Size in megabytes", "1 GB = 1,000 MB."], ["Speed in megabytes", "100 Mbps ÷ 8 = 12.5 MB each second."], ["Time", "1,000 ÷ 12.5 = 80 seconds, at full speed."]]},
+  {"type": "cta", "title": "Get the *basics* right", "text": "WGU students: try Introduction to IT questions with explanations."}
+ ],
+ "caption": "You pay for 100 Mbps, but the download window says 12.5 MB/s. 😤 Before you call your provider, look at the letter b.\n\n🔤 One letter, two units:\n\n* Small b means bit, a single 0 or 1\n* Big B means byte, a group of 8 bits\n* Network speeds are usually given in bits\n* File sizes are usually given in bytes\n\n➗ Divide by 8 to change bits into bytes:\n\n* 50 Mbps = 6.25 MB/s\n* 100 Mbps = 12.5 MB/s\n* 1,000 Mbps = 125 MB/s\n\nSo a 1 GB file on a 100 Mbps line takes about 80 seconds at best. Real downloads are often slower, because Wi-Fi, other devices and the website itself all play a part.\n\n🧑‍🏫 Mini challenge: how long would a 5 GB game take on a 50 Mbps line?\n\n📖 Starting Introduction to IT at WGU? Build your basics with practice questions at https://www.certsclub.com/\n\n📲 Send this to the friend who always complains about their Wi-Fi.\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #ITBasics #LearnIT #Networking #CertsClub"
+}
