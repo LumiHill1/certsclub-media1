@@ -1,0 +1,14 @@
+{
+ "vendor": "WGU",
+ "code": "Secure Software Design",
+ "theme": "terminal",
+ "art": "code",
+ "slides": [
+  {"type": "cover", "kicker": "Secure Software Design at WGU", "title": "Six ways to *break your app*", "sub": "Find them on paper, before you write any code."},
+  {"type": "list", "title": "STRIDE: *the first three*", "items": [["Spoofing", "Someone pretends to be another user. Protect with authentication."], ["Tampering", "Data is changed without permission. Protect its integrity."], ["Repudiation", "A user denies an action. Keep proof, such as logs."]]},
+  {"type": "list", "title": "STRIDE: *the last three*", "items": [["Information disclosure", "Private data leaks. Protect confidentiality."], ["Denial of service", "The app stops responding. Protect availability."], ["Elevation of privilege", "A user gains extra rights. Check authorization."]]},
+  {"type": "compare", "title": "Where does it *apply?*", "left": {"tag": "A process, such as a login service", "head": "All six threats", "text": "Ask every STRIDE question about code that runs."}, "right": {"tag": "A data flow, such as a web request", "head": "Three threats", "text": "Tampering, information disclosure and denial of service."}},
+  {"type": "cta", "title": "Think like *an attacker*", "text": "WGU students: try Secure Software Design questions with explanations."}
+ ],
+ "caption": "Picture the login page of a small online shop. 🛒 How many ways could someone attack it? STRIDE gives you six questions to ask.\n\n🕵️ Ask them one by one:\n\n* Spoofing: can someone log in as another customer?\n* Tampering: can they change the price in an order?\n* Repudiation: can they deny placing it?\n* Information disclosure: can they see other people's addresses?\n* Denial of service: can they make the site stop responding?\n* Elevation of privilege: can a customer become an admin?\n\n🛡️ Each question points to something you must protect: authentication, integrity, non-repudiation, confidentiality, availability and authorization, in that order.\n\n⏳ Ask early. Changing a diagram is much easier than rebuilding finished software.\n\n✍️ Your turn: sketch an app you use every day, draw arrows for the data, and write one STRIDE question beside each arrow.\n\n📖 Studying Secure Software Design at WGU? Practice at https://www.certsclub.com/\n\n💬 Which of the six do developers forget most often? Share your view.\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #SecureSoftwareDesign #ThreatModeling #AppSec #CertsClub"
+}
