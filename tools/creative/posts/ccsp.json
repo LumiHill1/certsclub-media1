@@ -1,0 +1,14 @@
+{
+ "vendor": "ISC2",
+ "code": "CCSP",
+ "theme": "beam",
+ "art": "cloud",
+ "slides": [
+  {"type": "cover", "kicker": "ISC2 CCSP", "title": "Your cloud study plan *needs AI*", "sub": "It appears in all six CCSP domains."},
+  {"type": "compare", "title": "Two objectives *to find first*", "left": {"tag": "Objective 1.6", "head": "How AI works in the cloud", "text": "Understand artificial intelligence and machine learning."}, "right": {"tag": "Objective 2.9", "head": "Keeping AI data safe", "text": "Understand how to protect the data that AI and ML use."}},
+  {"type": "list", "title": "AI threats *in plain words*", "items": [["Prompt injection", "Crafted input tricks a model into ignoring its instructions."], ["Model extraction", "An attacker copies a model by querying it many times."], ["Model inversion", "An attacker works back from answers to private training data."], ["Model drift", "Results get worse over time. It can also be a security signal."]]},
+  {"type": "facts", "title": "Before *you book*", "items": [["Domains", "6"], ["Years of work experience", "5"], ["Outline date", "Aug 2026"], ["Named AI objectives", "2"]], "note": "Check the ISC2 website for the full experience rules."},
+  {"type": "cta", "title": "Update *your notes*", "text": "Practice CCSP questions with explanations."}
+ ],
+ "caption": "You know encryption, shared responsibility and cloud contracts. But could you explain prompt injection in the CCSP exam? 🤖\n\nThe current CCSP outline took effect on August 1, 2026, and ISC2 links AI to every one of its six domains.\n\n🧠 Where it shows up:\n\n* Concepts and design: judging whether a provider is ready for AI workloads\n* Data security: protecting the data models learn from\n* Platform security: micro-segmentation for AI training clusters\n* Application security: input validation and rate limits against prompt injection\n* Operations: watching for model drift and using AI to search logs\n* Legal and risk: explainability under GDPR and the EU AI Act\n\n📝 A simple way to study it: take each domain you already know and add one page called \"What changes with AI?\" Fill it with one risk and one control.\n\n💼 CCSP is for experienced people. ISC2 lists five years of work experience.\n\n📖 Practice CCSP questions at https://www.certsclub.com/\n\n💬 Which AI risk worries your cloud team most? Let's compare notes below.\n\n#CCSP #ISC2 #CloudSecurity #AISecurity #CertsClub"
+}
