@@ -1,0 +1,14 @@
+{
+ "vendor": "Salesforce",
+ "code": "Certified MuleSoft Developer",
+ "theme": "poster",
+ "art": "code",
+ "slides": [
+  {"type": "cover", "kicker": "MuleSoft Developer", "title": "Five topics, *half the exam*", "sub": "Each one is worth 10%. Learn them first."},
+  {"type": "bars", "title": "The *10% club*", "items": [["Accessing and modifying events", "10%"], ["Structuring Mule applications", "10%"], ["Using connectors", "10%"], ["Processing records", "10%"], ["Transforming data", "10%"], ["Designing APIs", "8%"], ["Routing events", "8%"], ["Handling errors", "8%"]], "note": "Four smaller topics make up the remaining 26%."},
+  {"type": "facts", "title": "The exam *in numbers*", "items": [["Scored questions", "60"], ["Minutes", "120"], ["To pass", "70%"], ["Exam fee", "$200"]], "note": "Plus up to 5 unscored questions. A retake is $100. Prices are before tax."},
+  {"type": "bignum", "num": "42", "title": "Correct answers *to pass*", "text": "That is 70% of the 60 scored questions. You can miss 18 and still get there."},
+  {"type": "cta", "title": "Start with the *big five*", "text": "Practice MuleSoft Developer questions with explanations."}
+ ],
+ "caption": "Twelve topics on the MuleSoft Developer exam, but five of them carry half the marks. 🧩\n\n🏋️ The big five, at 10% each:\n\n* Accessing and modifying Mule events\n* Structuring Mule applications\n* Using connectors\n* Processing records\n* Transforming data\n\n📐 Next in line, at 8% each: designing APIs, routing events and handling errors.\n\n🔩 The rest: creating application networks, building API interfaces, and deploying and managing APIs are 7% each. Debugging is 5%.\n\n🧾 What to expect on the day: 60 scored questions, up to 5 unscored ones, 120 minutes and a 70% pass mark. It costs US$200 before tax, and there is no prerequisite.\n\n🛠️ Build one small project that covers all five: read a file of records, change the format, and send each record to a database. You will use every one of those skills.\n\n📖 When the project runs, try the MuleSoft questions at https://www.certsclub.com/\n\n💾 Save the list and tick off each topic as you finish it.\n\n#MuleSoft #MuleSoftDeveloper #Salesforce #APIDevelopment #CertsClub"
+}
