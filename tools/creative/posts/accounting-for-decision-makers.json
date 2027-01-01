@@ -1,0 +1,14 @@
+{
+ "vendor": "WGU",
+ "code": "Accounting for Decision Makers",
+ "theme": "notes",
+ "art": "chart",
+ "slides": [
+  {"type": "cover", "kicker": "Studying at WGU?", "title": "$8,000 in sales, *still a loss*", "sub": "A candle shop shows how break-even works."},
+  {"type": "facts", "title": "The shop's *monthly numbers*", "items": [["Price per candle", "$20"], ["Variable cost", "$12"], ["Fixed costs", "$4,000"], ["Candles sold", "400"]], "note": "Variable cost is per candle. Fixed costs stay the same however many sell."},
+  {"type": "list", "title": "Find *the loss*", "items": [["Margin per candle", "$20 − $12 = $8. This is the contribution margin."], ["Total margin", "400 candles × $8 = $3,200."], ["Take off fixed costs", "$3,200 − $4,000 = an $800 loss."]]},
+  {"type": "bignum", "num": "500", "title": "Candles to *break even*", "text": "Fixed costs ÷ contribution margin per unit: $4,000 ÷ $8 = 500."},
+  {"type": "cta", "title": "Practice the *numbers*", "text": "WGU students: try Accounting for Decision Makers questions with explanations."}
+ ],
+ "caption": "A candle shop sells 400 candles at $20 each. That's $8,000 in sales, and the owner still loses money. 🕯️ Why?\n\nSales pay for the candles first. Only what is left can pay the rent.\n\n✏️ The sum behind it:\n\n* Price $20 minus variable cost $12 leaves $8 per candle\n* Accountants call that $8 the contribution margin\n* 400 candles × $8 = $3,200\n* Fixed costs are $4,000, so the month ends $800 short\n\n🎯 Two questions a manager would ask next:\n\n* How many candles to break even? $4,000 ÷ $8 = 500\n* How many to earn $2,000 profit before tax? ($4,000 + $2,000) ÷ $8 = 750\n\n🔁 Try it yourself: the supplier raises the variable cost to $15. What is the new break-even point? Work it out before you scroll on.\n\n📖 Taking Accounting for Decision Makers at WGU? There are practice questions at https://www.certsclub.com/\n\n💬 Post your answer in the comments and explain how you got it.\n\nIndependent study resource, not affiliated with WGU.\n\n#WGU #WGUMBA #ManagerialAccounting #BreakEven #CertsClub"
+}
