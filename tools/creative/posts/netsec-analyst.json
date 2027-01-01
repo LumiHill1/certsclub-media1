@@ -1,0 +1,14 @@
+{
+ "vendor": "Palo Alto Networks",
+ "code": "Network Security Analyst",
+ "theme": "sunrise",
+ "art": "firewall",
+ "slides": [
+  {"type": "cover", "kicker": "Network Security Analyst", "title": "Your profile is *doing nothing*", "sub": "A security profile needs a rule before it works."},
+  {"type": "compare", "title": "Rule first, *then profile*", "left": {"tag": "Security policy rule", "head": "Can it pass?", "text": "Matches the traffic, then allows or blocks it."}, "right": {"tag": "Security profile", "head": "Is it safe?", "text": "Scans what the rule allowed. It must be attached to that rule."}},
+  {"type": "list", "title": "Why did a threat *get through?*", "items": [["Is a profile attached?", "An allow rule with no profile does not scan for threats."], ["Is it the right rule?", "Check which rule the traffic matched in the logs."], ["What is the action?", "A profile set to alert records the threat but lets it pass."]]},
+  {"type": "bars", "title": "Exam domains *by weight*", "items": [["Creating and applying objects", "30%"], ["Creating and applying policies", "30%"], ["Management and operations", "26%"], ["Troubleshooting", "14%"]], "note": "From the official Palo Alto Networks datasheet."},
+  {"type": "cta", "title": "Connect the *pieces*", "text": "Practice Network Security Analyst questions with explanations."}
+ ],
+ "caption": "You built a perfect antivirus profile on your Palo Alto Networks firewall. Malware still came through. 🧯 What went wrong?\n\nCheck whether the profile is attached to a rule. On its own, it scans nothing.\n\n🚪 The order matters:\n\n* The security policy rule decides if traffic may pass\n* The security profile then inspects the traffic that was allowed\n* Traffic that the rule blocks never reaches the profile\n\n🧰 Save yourself some clicks: put the profiles you use together into a security profile group. Name the group \"default\" and new rules pick it up automatically.\n\n📊 This link between objects and policies runs through the Network Security Analyst exam:\n\n* Object configuration: 30%\n* Policy creation: 30%\n* Management and operations: 26%\n* Troubleshooting: 14%\n\nThe exam also expects you to know Strata Cloud Manager and Strata Logging Service.\n\n📖 Work through practice questions at https://www.certsclub.com/\n\n👀 Firewall admins, go and check one allow rule today. Did it have a profile?\n\n#PaloAltoNetworks #NetworkSecurity #Firewall #StrataCloudManager #CertsClub"
+}
