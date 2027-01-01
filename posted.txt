@@ -140,3 +140,4 @@ NetSec-Analyst | 2027-01-02 12:00 | sunrise | firewall
 Accounting-for-Decision-Makers | 2027-01-02 13:30 | notes | chart
 IIA-CHAL-ACCTG | 2027-01-02 15:00 | blocks | books
 CCSP | 2027-01-02 16:30 | beam | cloud
+Introduction-to-IT | 2027-01-02 18:00 | comic | network
