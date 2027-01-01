@@ -1,6 +1,5 @@
 # CertsClub Instagram queue: add one exam code per line (optionally "CODE | Exam name").
 # The daily CertsClub task turns up to TEN lines per run into carousels, schedules them, then moves them to posted.txt.
-MCD-Level-1 | MuleSoft: Salesforce Certified MuleSoft Developer
 NetSec-Analyst | Palo Alto Networks: Network Security Analyst
 Accounting-for-Decision-Makers | WGU course: Accounting for Decision Makers
 IIA-CHAL-ACCTG | IIA: CIA Challenge Exam for accountants
