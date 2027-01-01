@@ -1,0 +1,14 @@
+{
+ "vendor": "IIA",
+ "code": "CIA Challenge Exam",
+ "theme": "blocks",
+ "art": "books",
+ "slides": [
+  {"type": "cover", "kicker": "For CPAs and CAs", "title": "Three exams? *Take one.*", "sub": "Qualified accountants have a shorter path to the CIA."},
+  {"type": "list", "title": "Is this route *for you?*", "items": [["You hold an active CPA or CA", "It must come from an accounting body the IIA approves."], ["You can prove it", "Ask your body for a letter of good standing."], ["You have photo ID", "It must be issued by a government."]], "note": "In the UK, Ireland and South Africa, you must also be an IIA member."},
+  {"type": "bars", "title": "What the *one exam* covers", "items": [["Engagement performance", "25%"], ["Professionalism and quality", "20%"], ["Engagement planning", "20%"], ["Results and monitoring", "20%"], ["Operations and audit plan", "15%"]], "note": "Syllabus in force since June 2026."},
+  {"type": "facts", "title": "Plan *your date*", "items": [["Questions", "150"], ["Minutes", "180"], ["Parts", "1"], ["Windows a year", "4"]], "note": "Testing runs in February, June, September and November."},
+  {"type": "cta", "title": "Pick *your window*", "text": "Practice CIA Challenge Exam questions with explanations."}
+ ],
+ "caption": "Already a CPA or CA? 🧮 You may be able to earn the Certified Internal Auditor (CIA) with one exam instead of the usual three parts.\n\nIt's called the CIA Challenge Exam, and the accounting version is for active CPA and CA holders from bodies approved by The IIA.\n\n📎 Have these ready when you apply:\n\n* A letter of good standing from your accounting body\n* Government-issued photo ID\n* IIA membership, if you are in the UK, Ireland or South Africa\n\nYou don't need to show proof of work experience.\n\n🕰️ One sitting: 150 multiple-choice questions in 180 minutes, in English, French or Spanish.\n\n🗓️ You can apply all year, but testing only happens in February, June, September and November.\n\n📚 Engagement work is the heart of it. Planning (20%), performance (25%) and results (20%) add up to 65% of the syllabus.\n\n💲 The IIA changes its prices on January 4, 2027, so check its website before you pay.\n\n📖 Start practicing at https://www.certsclub.com/\n\n🤝 Tag an accountant who is thinking about internal audit.\n\n#CIA #InternalAudit #CPA #CharteredAccountant #CertsClub"
+}
