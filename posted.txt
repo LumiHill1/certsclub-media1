@@ -137,3 +137,4 @@ Identity-Security-Administrator | 2027-01-01 22:30 | transit | shield
 Workday-Pro-Recruiting | 2027-01-02 09:00 | stamp | target
 MCD-Level-1 | 2027-01-02 10:30 | poster | code
 NetSec-Analyst | 2027-01-02 12:00 | sunrise | firewall
+Accounting-for-Decision-Makers | 2027-01-02 13:30 | notes | chart
