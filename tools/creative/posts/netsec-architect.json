@@ -1,0 +1,14 @@
+{
+ "vendor": "Palo Alto Networks",
+ "code": "Network Security Architect",
+ "theme": "night",
+ "art": "shield",
+ "slides": [
+  {"type": "cover", "kicker": "Network Security Architect", "title": "Ten domains, *no shortcut*", "sub": "The biggest one is only 13% of the exam."},
+  {"type": "bars", "title": "How the exam *is split*", "items": [["Centralized management and IAM", "13%"], ["AI security", "11%"], ["SSE private application access", "11%"], ["Modernizing branches", "11%"], ["Securing IoT", "11%"], ["Public cloud", "11%"], ["Private cloud", "10%"], ["Zero Trust enterprise", "8%"], ["Mobile user security", "7%"], ["Data security", "7%"]]},
+  {"type": "compare", "title": "A design choice *to know*", "left": {"tag": "Segmentation", "head": "Divide the network", "text": "Split it into smaller parts. The focus is traffic in and out (north-south)."}, "right": {"tag": "Microsegmentation", "head": "Protect each workload", "text": "Control east-west traffic, which moves between workloads inside."}},
+  {"type": "facts", "title": "Who *it's for*", "items": [["Years designing", "5+"], ["Years with the products", "2+"], ["Level", "Architect"], ["Exam language", "English"]], "note": "It assumes you already know the specialist-level topics."},
+  {"type": "cta", "title": "Cover *every domain*", "text": "Practice Network Security Architect questions with explanations."}
+ ],
+ "caption": "Some exams let you lean on one or two heavy topics. The Palo Alto Networks Network Security Architect exam doesn't. 🏛️\n\nIts ten domains sit between 7% and 13%, so one weak area can't be hidden.\n\n🧊 Grouped to make planning easier:\n\n* Cloud, public and private: 21%\n* Users and private apps (SSE access, mobile users): 18%\n* Centralized management and IAM: 13%\n* Branches: 11%\n* IoT: 11%\n* AI security: 11%\n* Zero Trust: 8%\n* Data security: 7%\n\n🪤 One pair to get straight: segmentation splits the network and mostly guards traffic coming in and going out. Microsegmentation controls traffic between workloads, which limits how far an attacker can move.\n\n🗃️ Study by drawing. Pick one imaginary company with a data center, three branches and remote staff. Design its security on paper, one domain at a time.\n\n🎖️ It is aimed at people with 5+ years of Zero Trust architecture work and 2+ years using Palo Alto Networks products.\n\n📖 Check every domain with practice at https://www.certsclub.com/\n\n💾 Save this as your domain checklist.\n\n#PaloAltoNetworks #SecurityArchitect #ZeroTrust #SASE #CertsClub"
+}
