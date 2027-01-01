@@ -1,6 +1,5 @@
 # CertsClub Instagram queue: add one exam code per line (optionally "CODE | Exam name").
 # The daily CertsClub task turns up to TEN lines per run into carousels, schedules them, then moves them to posted.txt.
-NetSec-Architect | Palo Alto Networks: Network Security Architect
 Workday-Pro-Compensation
 MCD-Level-2 | MuleSoft: Salesforce Certified MuleSoft Developer II
 Secure-Software-Design | WGU course: Secure Software Design
