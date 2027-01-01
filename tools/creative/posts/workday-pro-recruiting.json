@@ -1,0 +1,14 @@
+{
+ "vendor": "Workday",
+ "code": "Pro Recruiting",
+ "theme": "stamp",
+ "art": "target",
+ "slides": [
+  {"type": "cover", "kicker": "Workday Pro Recruiting", "title": "You can't hire *from this one*", "sub": "Know what an evergreen requisition is really for."},
+  {"type": "compare", "title": "Two requisitions, *two jobs*", "left": {"tag": "Evergreen", "head": "Builds the pipeline", "text": "Collects candidates all the time. It has no link to a position."}, "right": {"tag": "Job requisition", "head": "Makes the hire", "text": "Tied to a real opening. The employment agreement and hire happen here."}},
+  {"type": "list", "title": "From interest *to hire*", "items": [["Collect", "Candidates apply to the evergreen requisition."], ["Link", "Connect it to a job requisition with a matching job profile."], ["Move", "Send the chosen candidate to the linked job requisition."], ["Hire", "Finish the hire there."]]},
+  {"type": "facts", "title": "Keep it *manageable*", "items": [["Linked requisitions, up to", "200"], ["Job profiles, up to", "2,000"], ["Candidates, up to", "3,000"], ["Refresh it", "Yearly"]], "note": "Workday's recommended limits for each evergreen requisition."},
+  {"type": "cta", "title": "Learn the *whole flow*", "text": "Practice Workday Pro Recruiting questions with explanations."}
+ ],
+ "caption": "Your best candidate is sitting in an evergreen requisition, and the Hire step isn't there. 🌲 Nothing is broken. Workday works this way on purpose.\n\n🧲 What an evergreen requisition does:\n\n* Stays open so people can apply at any time\n* Suits seasonal, high-volume and hard-to-fill roles\n* Has no connection to a position\n\n🤝 What a job requisition does:\n\n* Represents the real opening\n* Takes the candidate through the employment agreement and the hire\n\nSo you link the two, then move the candidate across. The job profile on the job requisition has to match one on the evergreen requisition.\n\n⚠️ Easy to miss: once a candidate has moved between linked requisitions, you can't remove that link.\n\n🧭 Workday Pro Recruiting is for customer and partner teams who set up requisitions, career sites and the job application process.\n\n📖 Test yourself on topics like this at https://www.certsclub.com/\n\n💬 Which of your roles would suit an evergreen requisition? Add it below.\n\n#Workday #WorkdayRecruiting #TalentAcquisition #HRTech #CertsClub"
+}
