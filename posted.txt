@@ -142,3 +142,4 @@ IIA-CHAL-ACCTG | 2027-01-02 15:00 | blocks | books
 CCSP | 2027-01-02 16:30 | beam | cloud
 Introduction-to-IT | 2027-01-02 18:00 | comic | network
 NetSec-Architect | 2027-01-02 19:30 | night | shield
+Workday-Pro-Compensation | 2027-01-02 21:00 | magazine | chart
